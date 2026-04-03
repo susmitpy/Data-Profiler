@@ -1,0 +1,6 @@
+Run id: 20260403T143642Z
+Sources profiled: 11
+Tables profiled: 94
+Total errors: 0
+Summary: artifacts/20260403T143642Z__summary.json
+Effective knobs: sampling_limit=0, concurrency=1, stats_depth=basic, distinct_count_mode=exact, row_count_mode=exact, sqlite_tuned_reads=False, cred_store_file=/Users/susmit/data_profiler/cred_store.json, output_dir=artifacts

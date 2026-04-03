@@ -1,0 +1,14 @@
+{
+    "snowflake_cred": {
+        "account_id": "",
+        "login": "",
+        "role": "",
+        "warehouse": "",
+        "password": ""
+    },
+     "databricks_sql_cred": {
+        "server_hostname": "",
+        "http_path": "",
+        "access_token": ""
+    }
+}

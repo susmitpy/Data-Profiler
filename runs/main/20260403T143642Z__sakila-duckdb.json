@@ -1,0 +1,2696 @@
+{
+  "duration_ms": 473,
+  "errors": [],
+  "finished_at": "2026-04-03T14:40:49.792137Z",
+  "metadata": {
+    "concurrency": 1,
+    "distinct_count_mode": "exact",
+    "exclude_table": [],
+    "include_table": [],
+    "row_count_mode": "exact",
+    "sampling_limit": 0,
+    "seed": 1337,
+    "sqlite_tuned_reads": false,
+    "stats_depth": "basic"
+  },
+  "run_id": "20260403T143642Z",
+  "source_name": "Sakila DuckDB",
+  "source_path": "/Users/susmit/data_profiler/data/sakila.duckdb",
+  "source_type": "duckdb",
+  "started_at": "2026-04-03T14:40:49.319021Z",
+  "summary": {
+    "columns_profiled": 120,
+    "errors_count": 0,
+    "tables_discovered": 21,
+    "tables_profiled": 21
+  },
+  "tables": [
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "DOUBLE",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "actor_id",
+            "nullable": true
+          },
+          "harmonized_type": "number",
+          "name": "actor_id",
+          "physical_type": "DOUBLE",
+          "stats": {
+            "distinct_count": 200,
+            "histogram": [],
+            "max_value": 200.0,
+            "min_value": 1.0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "first_name",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "first_name",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 128,
+            "histogram": [],
+            "max_value": "ZERO",
+            "min_value": "ADAM",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_name",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "last_name",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 121,
+            "histogram": [],
+            "max_value": "ZELLWEGER",
+            "min_value": "AKROYD",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "2021-03-06T15:52:00",
+            "min_value": "2021-03-06T15:51:59",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "actor",
+      "row_count": 200
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "address_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "address_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 603,
+            "histogram": [],
+            "max_value": 605,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "address",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "address",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 603,
+            "histogram": [],
+            "max_value": "999 Sanaa Loop",
+            "min_value": "1 Valle de Santiago Avenue",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "address2",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "address2",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 0,
+            "histogram": [],
+            "max_value": null,
+            "min_value": null,
+            "null_count": 603,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "district",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "district",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": " ",
+            "min_value": " ",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "city_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "city_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 599,
+            "histogram": [],
+            "max_value": 600,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "postal_code",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "postal_code",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 596,
+            "histogram": [],
+            "max_value": "99865",
+            "min_value": "1027",
+            "null_count": 4,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "phone",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "phone",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": " ",
+            "min_value": " ",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 6,
+            "histogram": [],
+            "max_value": "2021-03-06T15:51:59",
+            "min_value": "2021-03-06T15:51:54",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "address",
+      "row_count": 603
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "category_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "category_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 16,
+            "histogram": [],
+            "max_value": 16,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "name",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "name",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 16,
+            "histogram": [],
+            "max_value": "Travel",
+            "min_value": "Action",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": "2021-03-06T15:52:00",
+            "min_value": "2021-03-06T15:52:00",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "category",
+      "row_count": 16
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "city_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "city_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 600,
+            "histogram": [],
+            "max_value": 600,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "city",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "city",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 599,
+            "histogram": [],
+            "max_value": "s-Hertogenbosch",
+            "min_value": "A Corua (La Corua)",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "country_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "country_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 109,
+            "histogram": [],
+            "max_value": 109,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 6,
+            "histogram": [],
+            "max_value": "2021-03-06T15:51:54",
+            "min_value": "2021-03-06T15:51:49",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "city",
+      "row_count": 600
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "country_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "country_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 109,
+            "histogram": [],
+            "max_value": 109,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "country",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "country",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 109,
+            "histogram": [],
+            "max_value": "Zambia",
+            "min_value": "Afghanistan",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": "2021-03-06T15:51:49",
+            "min_value": "2021-03-06T15:51:49",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "country",
+      "row_count": 109
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "customer_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "customer_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 599,
+            "histogram": [],
+            "max_value": 599,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "store_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "store_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "first_name",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "first_name",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 591,
+            "histogram": [],
+            "max_value": "ZACHARY",
+            "min_value": "AARON",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_name",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "last_name",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 599,
+            "histogram": [],
+            "max_value": "YOUNG",
+            "min_value": "ABNEY",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "email",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "email",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 599,
+            "histogram": [],
+            "max_value": "ZACHARY.HITE@sakilacustomer.org",
+            "min_value": "AARON.SELBY@sakilacustomer.org",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "address_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "address_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 599,
+            "histogram": [],
+            "max_value": 605,
+            "min_value": 5,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "active",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "active",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "1",
+            "min_value": "0",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "create_date",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "create_date",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "2006-02-14T22:04:37",
+            "min_value": "2006-02-14T22:04:36",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 6,
+            "histogram": [],
+            "max_value": "2021-03-06T15:53:41",
+            "min_value": "2021-03-06T15:53:36",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "customer",
+      "row_count": 599
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "ID",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "ID",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 599,
+            "histogram": [],
+            "max_value": 599,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "name",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "name",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 599,
+            "histogram": [],
+            "max_value": "ZACHARY HITE",
+            "min_value": "AARON SELBY",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "address",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "address",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 599,
+            "histogram": [],
+            "max_value": "999 Sanaa Loop",
+            "min_value": "1 Valle de Santiago Avenue",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "zip_code",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "zip_code",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 596,
+            "histogram": [],
+            "max_value": "99865",
+            "min_value": "1027",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "phone",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "phone",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": " ",
+            "min_value": " ",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "city",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "city",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 597,
+            "histogram": [],
+            "max_value": "s-Hertogenbosch",
+            "min_value": "A Corua (La Corua)",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "country",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "country",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 108,
+            "histogram": [],
+            "max_value": "Zambia",
+            "min_value": "Afghanistan",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "notes",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "notes",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "active",
+            "min_value": "",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "SID",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "SID",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "customer_list",
+      "row_count": 599
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "film_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "film_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 1000,
+            "histogram": [],
+            "max_value": 1000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "title",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "title",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 1000,
+            "histogram": [],
+            "max_value": "ZORRO ARK",
+            "min_value": "ACADEMY DINOSAUR",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "description",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "description",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 1000,
+            "histogram": [],
+            "max_value": "A Unbelieveable Yarn of a Student And a Database Administrator who must Outgun a Husband in An Abandoned Mine Shaft",
+            "min_value": "A Action-Packed Character Study of a Astronaut And a Explorer who must Reach a Monkey in A MySQL Convention",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "release_year",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "release_year",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": "2006",
+            "min_value": "2006",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "language_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "language_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": 1,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "original_language_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "original_language_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 0,
+            "histogram": [],
+            "max_value": null,
+            "min_value": null,
+            "null_count": 1000,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "rental_duration",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "rental_duration",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 5,
+            "histogram": [],
+            "max_value": 7,
+            "min_value": 3,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "DOUBLE",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "rental_rate",
+            "nullable": true
+          },
+          "harmonized_type": "number",
+          "name": "rental_rate",
+          "physical_type": "DOUBLE",
+          "stats": {
+            "distinct_count": 3,
+            "histogram": [],
+            "max_value": 4.99,
+            "min_value": 0.99,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "length",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "length",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 140,
+            "histogram": [],
+            "max_value": 185,
+            "min_value": 46,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "DOUBLE",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "replacement_cost",
+            "nullable": true
+          },
+          "harmonized_type": "number",
+          "name": "replacement_cost",
+          "physical_type": "DOUBLE",
+          "stats": {
+            "distinct_count": 21,
+            "histogram": [],
+            "max_value": 29.99,
+            "min_value": 9.99,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "rating",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "rating",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 5,
+            "histogram": [],
+            "max_value": "R",
+            "min_value": "G",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "special_features",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "special_features",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 15,
+            "histogram": [],
+            "max_value": "Trailers,Deleted Scenes,Behind the Scenes",
+            "min_value": "Behind the Scenes",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 9,
+            "histogram": [],
+            "max_value": "2021-03-06T15:52:08",
+            "min_value": "2021-03-06T15:52:00",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "film",
+      "row_count": 1000
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "actor_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "actor_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 200,
+            "histogram": [],
+            "max_value": 200,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "film_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "film_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 997,
+            "histogram": [],
+            "max_value": 1000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 44,
+            "histogram": [],
+            "max_value": "2021-03-06T15:53:28",
+            "min_value": "2021-03-06T15:52:45",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "film_actor",
+      "row_count": 5462
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "film_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "film_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 1000,
+            "histogram": [],
+            "max_value": 1000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "category_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "category_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 16,
+            "histogram": [],
+            "max_value": 16,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 9,
+            "histogram": [],
+            "max_value": "2021-03-06T15:53:36",
+            "min_value": "2021-03-06T15:53:28",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "film_category",
+      "row_count": 1000
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "FID",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "FID",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 997,
+            "histogram": [],
+            "max_value": 1000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "title",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "title",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 997,
+            "histogram": [],
+            "max_value": "ZORRO ARK",
+            "min_value": "ACADEMY DINOSAUR",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "description",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "description",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 997,
+            "histogram": [],
+            "max_value": "A Unbelieveable Yarn of a Student And a Database Administrator who must Outgun a Husband in An Abandoned Mine Shaft",
+            "min_value": "A Action-Packed Character Study of a Astronaut And a Explorer who must Reach a Monkey in A MySQL Convention",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "category",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "category",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 16,
+            "histogram": [],
+            "max_value": "Travel",
+            "min_value": "Action",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "DOUBLE",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "price",
+            "nullable": true
+          },
+          "harmonized_type": "number",
+          "name": "price",
+          "physical_type": "DOUBLE",
+          "stats": {
+            "distinct_count": 3,
+            "histogram": [],
+            "max_value": 4.99,
+            "min_value": 0.99,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "length",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "length",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 140,
+            "histogram": [],
+            "max_value": 185,
+            "min_value": 46,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "rating",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "rating",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 5,
+            "histogram": [],
+            "max_value": "R",
+            "min_value": "G",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "actors",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "actors",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 199,
+            "histogram": [],
+            "max_value": "ZERO CAGE",
+            "min_value": "ADAM GRANT",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "film_list",
+      "row_count": 5462
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "film_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "film_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 0,
+            "histogram": [],
+            "max_value": null,
+            "min_value": null,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "title",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "title",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 0,
+            "histogram": [],
+            "max_value": null,
+            "min_value": null,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "description",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "description",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 0,
+            "histogram": [],
+            "max_value": null,
+            "min_value": null,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "film_text",
+      "row_count": 0
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "inventory_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "inventory_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 4581,
+            "histogram": [],
+            "max_value": 4581,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "film_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "film_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 958,
+            "histogram": [],
+            "max_value": 1000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "store_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "store_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 38,
+            "histogram": [],
+            "max_value": "2021-03-06T15:52:45",
+            "min_value": "2021-03-06T15:52:08",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "inventory",
+      "row_count": 4581
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "language_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "language_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 6,
+            "histogram": [],
+            "max_value": 6,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "name",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "name",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 6,
+            "histogram": [],
+            "max_value": "Mandarin",
+            "min_value": "English",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": "2021-03-06T15:51:48",
+            "min_value": "2021-03-06T15:51:48",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "language",
+      "row_count": 6
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "payment_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "payment_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 16049,
+            "histogram": [],
+            "max_value": 16049,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "customer_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "customer_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 599,
+            "histogram": [],
+            "max_value": 599,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "staff_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "staff_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "rental_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "rental_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 16044,
+            "histogram": [],
+            "max_value": 16049,
+            "min_value": 1,
+            "null_count": 5,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "DOUBLE",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "amount",
+            "nullable": true
+          },
+          "harmonized_type": "number",
+          "name": "amount",
+          "physical_type": "DOUBLE",
+          "stats": {
+            "distinct_count": 19,
+            "histogram": [],
+            "max_value": 11.99,
+            "min_value": 0.0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "payment_date",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "payment_date",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 15819,
+            "histogram": [],
+            "max_value": "2006-02-14T15:16:03",
+            "min_value": "2005-05-24T22:53:30",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 133,
+            "histogram": [],
+            "max_value": "2021-03-06T15:58:09",
+            "min_value": "2021-03-06T15:55:57",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "payment",
+      "row_count": 16049
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "rental_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "rental_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 16044,
+            "histogram": [],
+            "max_value": 16049,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "rental_date",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "rental_date",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 15815,
+            "histogram": [],
+            "max_value": "2006-02-14T15:16:03",
+            "min_value": "2005-05-24T22:53:30",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "inventory_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "inventory_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 4580,
+            "histogram": [],
+            "max_value": 4581,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "customer_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "customer_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 599,
+            "histogram": [],
+            "max_value": 599,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "return_date",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "return_date",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 15836,
+            "histogram": [],
+            "max_value": "2005-09-02T02:35:22",
+            "min_value": "2005-05-25T23:55:21",
+            "null_count": 183,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "staff_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "staff_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 137,
+            "histogram": [],
+            "max_value": "2021-03-06T15:55:57",
+            "min_value": "2021-03-06T15:53:41",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "rental",
+      "row_count": 16044
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "category",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "category",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 16,
+            "histogram": [],
+            "max_value": "Travel",
+            "min_value": "Action",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "DOUBLE",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "total_sales",
+            "nullable": true
+          },
+          "harmonized_type": "number",
+          "name": "total_sales",
+          "physical_type": "DOUBLE",
+          "stats": {
+            "distinct_count": 16,
+            "histogram": [],
+            "max_value": 5314.209999999848,
+            "min_value": 3417.719999999933,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "sales_by_film_category",
+      "row_count": 16
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "store_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "store_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "store",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "store",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "Woodridge,Australia",
+            "min_value": "Lethbridge,Canada",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "manager",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "manager",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "Mike Hillyer",
+            "min_value": "Jon Stephens",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "DOUBLE",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "total_sales",
+            "nullable": true
+          },
+          "harmonized_type": "number",
+          "name": "total_sales",
+          "physical_type": "DOUBLE",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 33726.770000005024,
+            "min_value": 33679.790000004956,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "sales_by_store",
+      "row_count": 2
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "staff_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "staff_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "first_name",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "first_name",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "Mike",
+            "min_value": "Jon",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_name",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "last_name",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "Stephens",
+            "min_value": "Hillyer",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "address_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "address_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 4,
+            "min_value": 3,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BLOB",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "picture",
+            "nullable": true
+          },
+          "harmonized_type": "binary",
+          "name": "picture",
+          "physical_type": "BLOB",
+          "stats": {
+            "distinct_count": 0,
+            "histogram": [],
+            "max_value": null,
+            "min_value": null,
+            "null_count": 2,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "email",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "email",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "Mike.Hillyer@sakilastaff.com",
+            "min_value": "Jon.Stephens@sakilastaff.com",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "store_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "store_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "active",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "active",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": 1,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "username",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "username",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "Mike",
+            "min_value": "Jon",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "password",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "password",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": "8cb2237d0679ca88db6464eac60da96345513964",
+            "min_value": "8cb2237d0679ca88db6464eac60da96345513964",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": "2021-03-06T15:52:00",
+            "min_value": "2021-03-06T15:52:00",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "staff",
+      "row_count": 2
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "ID",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "ID",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "name",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "name",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "Mike Hillyer",
+            "min_value": "Jon Stephens",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "address",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "address",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "23 Workhaven Lane",
+            "min_value": "1411 Lillydale Drive",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "zip_code",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "zip_code",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 0,
+            "histogram": [],
+            "max_value": null,
+            "min_value": null,
+            "null_count": 2,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "phone",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "phone",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": " ",
+            "min_value": " ",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "city",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "city",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "Woodridge",
+            "min_value": "Lethbridge",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "VARCHAR",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "country",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "country",
+          "physical_type": "VARCHAR",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "Canada",
+            "min_value": "Australia",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "SID",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "SID",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "staff_list",
+      "row_count": 2
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "store_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "store_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "manager_staff_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "manager_staff_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "BIGINT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "address_id",
+            "nullable": true
+          },
+          "harmonized_type": "integer",
+          "name": "address_id",
+          "physical_type": "BIGINT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": 2,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TIMESTAMP",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "last_update",
+            "nullable": true
+          },
+          "harmonized_type": "datetime",
+          "name": "last_update",
+          "physical_type": "TIMESTAMP",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": "2021-03-06T15:52:00",
+            "min_value": "2021-03-06T15:52:00",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "store",
+      "row_count": 2
+    }
+  ]
+}

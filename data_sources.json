@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Bakehouse DataBricks",
+        "db": "samples.bakehouse",
+        "ds_type": "databricks_sql",
+        "cred_id": "databricks_sql_cred"
+    },
+    {
+        "name": "Gas Stations SF",
+        "db": "PUBLIC.gas_station",
+        "ds_type": "snowflake",
+        "cred_id": "snowflake_cred"
+    },
+    {
+        "name": "CRM Sales SF",
+        "db": "PUBLIC.crm_sales",
+        "ds_type": "snowflake",
+        "cred_id": "snowflake_cred"
+    },
+    {
+        "name": "Sakila SF",
+        "db": "PUBLIC.sakila",
+        "ds_type": "snowflake",
+        "cred_id": "snowflake_cred"
+    },
+    {
+        "name": "Snowflake Sample Data",
+        "db": "TPCH_SF1.SNOWFLAKE_SAMPLE_DATA",
+        "ds_type": "snowflake",
+        "cred_id": "snowflake_cred"
+    },
+    {
+        "name": "Gas Stations Sqlite",
+        "rel_path": "gas_station.sqlite",
+        "ds_type": "sqlite"
+    },
+    {
+        "name": "CRM Sales Sqlite",
+        "rel_path": "crm_sales.sqlite",
+        "ds_type": "sqlite"
+    },
+    {
+        "name": "Sakila Sqlite",
+        "rel_path": "sakila.sqlite",
+        "ds_type": "sqlite"
+    },
+    {
+        "name": "Gas Stations DuckDB",
+        "rel_path": "gas_station.duckdb",
+        "ds_type": "duckdb"
+    },
+    {
+        "name": "CRM Sales DuckDB",
+        "rel_path": "crm_sales.duckdb",
+        "ds_type": "duckdb"
+    },
+    {
+        "name": "Sakila DuckDB",
+        "rel_path": "sakila.duckdb",
+        "ds_type": "duckdb"
+    }
+]

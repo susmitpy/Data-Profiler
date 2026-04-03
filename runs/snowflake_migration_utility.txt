@@ -1,0 +1,29 @@
+Migrating 5 tables from gas_station.sqlite to Snowflake database gas_station
+  - customers: 32461 rows
+  - gasstations: 5716 rows
+  - products: 591 rows
+  - transactions_1k: 1000 rows
+  - yearmonth: 383282 rows
+Migrating 4 tables from crm_sales.sqlite to Snowflake database crm_sales
+  - ACCOUNTS: 85 rows
+  - PRODUCTS: 7 rows
+  - SALES_PIPELINE: 8800 rows
+  - SALES_TEAMS: 35 rows
+Migrating 16 tables from sakila.sqlite to Snowflake database sakila
+  - actor: 200 rows
+  - address: 603 rows
+  - category: 16 rows
+  - city: 600 rows
+  - country: 109 rows
+  - customer: 599 rows
+  - film: 1000 rows
+  - film_actor: 5462 rows
+  - film_category: 1000 rows
+  - film_text: 0 rows
+  - inventory: 4581 rows
+  - language: 6 rows
+  - payment: 16049 rows
+  - rental: 16044 rows
+  - staff: 2 rows
+  - store: 2 rows
+Snowflake migration completed.

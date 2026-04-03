@@ -1,0 +1,1366 @@
+{
+  "duration_ms": 79353,
+  "errors": [],
+  "finished_at": "2026-04-03T14:44:21.998116Z",
+  "metadata": {
+    "concurrency": 1,
+    "distinct_count_mode": "exact",
+    "exclude_table": [],
+    "include_table": [],
+    "row_count_mode": "exact",
+    "sampling_limit": 0,
+    "seed": 1337,
+    "sqlite_tuned_reads": false,
+    "stats_depth": "basic"
+  },
+  "run_id": "20260403T143642Z",
+  "source_name": "Snowflake Sample Data",
+  "source_path": "snowflake://TPCH_SF1.SNOWFLAKE_SAMPLE_DATA",
+  "source_type": "snowflake",
+  "started_at": "2026-04-03T14:43:02.644999Z",
+  "summary": {
+    "columns_profiled": 61,
+    "errors_count": 0,
+    "tables_discovered": 8,
+    "tables_profiled": 8
+  },
+  "tables": [
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "C_CUSTKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "C_CUSTKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 150000,
+            "histogram": [],
+            "max_value": 150000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "C_NAME",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "C_NAME",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 150000,
+            "histogram": [],
+            "max_value": "Customer#000150000",
+            "min_value": "Customer#000000001",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "C_ADDRESS",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "C_ADDRESS",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 150000,
+            "histogram": [],
+            "max_value": "zzxGktzXTMKS1BxZlgQ9nqQ",
+            "min_value": "   2uZwVhQvwA",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "C_NATIONKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "C_NATIONKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 25,
+            "histogram": [],
+            "max_value": 24,
+            "min_value": 0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "C_PHONE",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "C_PHONE",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 150000,
+            "histogram": [],
+            "max_value": "34-999-618-6881",
+            "min_value": "10-100-106-1617",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "C_ACCTBAL",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "C_ACCTBAL",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 140187,
+            "histogram": [],
+            "max_value": 9999.99,
+            "min_value": -999.99,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "C_MKTSEGMENT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "C_MKTSEGMENT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 5,
+            "histogram": [],
+            "max_value": "MACHINERY",
+            "min_value": "AUTOMOBILE",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "C_COMMENT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "C_COMMENT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 149968,
+            "histogram": [],
+            "max_value": "zzle. blithely regular instructions cajol",
+            "min_value": " Tiresias according to the slyly blithe instructions detect quickly at the slyly express courts. express dinos wake ",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": "Customer data as defined by TPC-H",
+      "name": "TPCH_SF1.CUSTOMER",
+      "row_count": 150000
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_ORDERKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "L_ORDERKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 1500000,
+            "histogram": [],
+            "max_value": 6000000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_PARTKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "L_PARTKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 200000,
+            "histogram": [],
+            "max_value": 200000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_SUPPKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "L_SUPPKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 10000,
+            "histogram": [],
+            "max_value": 10000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_LINENUMBER",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "L_LINENUMBER",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 7,
+            "histogram": [],
+            "max_value": 7,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_QUANTITY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "L_QUANTITY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 50,
+            "histogram": [],
+            "max_value": 50.0,
+            "min_value": 1.0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_EXTENDEDPRICE",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "L_EXTENDEDPRICE",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 933900,
+            "histogram": [],
+            "max_value": 104949.5,
+            "min_value": 901.0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_DISCOUNT",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "L_DISCOUNT",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 11,
+            "histogram": [],
+            "max_value": 0.1,
+            "min_value": 0.0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_TAX",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "L_TAX",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 9,
+            "histogram": [],
+            "max_value": 0.08,
+            "min_value": 0.0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_RETURNFLAG",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "L_RETURNFLAG",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 3,
+            "histogram": [],
+            "max_value": "R",
+            "min_value": "A",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_LINESTATUS",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "L_LINESTATUS",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 2,
+            "histogram": [],
+            "max_value": "O",
+            "min_value": "F",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "DATE",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_SHIPDATE",
+            "nullable": false
+          },
+          "harmonized_type": "date",
+          "name": "L_SHIPDATE",
+          "physical_type": "DATE",
+          "stats": {
+            "distinct_count": 2526,
+            "histogram": [],
+            "max_value": "1998-12-01",
+            "min_value": "1992-01-02",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "DATE",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_COMMITDATE",
+            "nullable": false
+          },
+          "harmonized_type": "date",
+          "name": "L_COMMITDATE",
+          "physical_type": "DATE",
+          "stats": {
+            "distinct_count": 2466,
+            "histogram": [],
+            "max_value": "1998-10-31",
+            "min_value": "1992-01-31",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "DATE",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_RECEIPTDATE",
+            "nullable": false
+          },
+          "harmonized_type": "date",
+          "name": "L_RECEIPTDATE",
+          "physical_type": "DATE",
+          "stats": {
+            "distinct_count": 2554,
+            "histogram": [],
+            "max_value": "1998-12-31",
+            "min_value": "1992-01-04",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_SHIPINSTRUCT",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "L_SHIPINSTRUCT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 4,
+            "histogram": [],
+            "max_value": "TAKE BACK RETURN",
+            "min_value": "COLLECT COD",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_SHIPMODE",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "L_SHIPMODE",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 7,
+            "histogram": [],
+            "max_value": "TRUCK",
+            "min_value": "AIR",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "L_COMMENT",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "L_COMMENT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 4580667,
+            "histogram": [],
+            "max_value": "zzle? slyly final platelets sleep quickly. ",
+            "min_value": " Tiresias ",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": "Lineitem data as defined by TPC-H",
+      "name": "TPCH_SF1.LINEITEM",
+      "row_count": 6001215
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "N_NATIONKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "N_NATIONKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 25,
+            "histogram": [],
+            "max_value": 24,
+            "min_value": 0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "N_NAME",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "N_NAME",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 25,
+            "histogram": [],
+            "max_value": "VIETNAM",
+            "min_value": "ALGERIA",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "N_REGIONKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "N_REGIONKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 5,
+            "histogram": [],
+            "max_value": 4,
+            "min_value": 0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "N_COMMENT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "N_COMMENT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 25,
+            "histogram": [],
+            "max_value": "y final packages. slow foxes cajole quickly. quickly silent platelets breach ironic accounts. unusual pinto be",
+            "min_value": " haggle. carefully final deposits detect slyly agai",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": "Nation data as defined by TPC-H",
+      "name": "TPCH_SF1.NATION",
+      "row_count": 25
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "O_ORDERKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "O_ORDERKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 1500000,
+            "histogram": [],
+            "max_value": 6000000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "O_CUSTKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "O_CUSTKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 99996,
+            "histogram": [],
+            "max_value": 149999,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "O_ORDERSTATUS",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "O_ORDERSTATUS",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 3,
+            "histogram": [],
+            "max_value": "P",
+            "min_value": "F",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "O_TOTALPRICE",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "O_TOTALPRICE",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 1464556,
+            "histogram": [],
+            "max_value": 555285.16,
+            "min_value": 857.71,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "DATE",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "O_ORDERDATE",
+            "nullable": false
+          },
+          "harmonized_type": "date",
+          "name": "O_ORDERDATE",
+          "physical_type": "DATE",
+          "stats": {
+            "distinct_count": 2406,
+            "histogram": [],
+            "max_value": "1998-08-02",
+            "min_value": "1992-01-01",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "O_ORDERPRIORITY",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "O_ORDERPRIORITY",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 5,
+            "histogram": [],
+            "max_value": "5-LOW",
+            "min_value": "1-URGENT",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "O_CLERK",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "O_CLERK",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 1000,
+            "histogram": [],
+            "max_value": "Clerk#000001000",
+            "min_value": "Clerk#000000001",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "O_SHIPPRIORITY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "O_SHIPPRIORITY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 1,
+            "histogram": [],
+            "max_value": 0,
+            "min_value": 0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "O_COMMENT",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "O_COMMENT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 1482071,
+            "histogram": [],
+            "max_value": "zzle? furiously ironic instructions among the unusual t",
+            "min_value": " Tiresias about the blithely ironic a",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": "Orders data as defined by TPC-H",
+      "name": "TPCH_SF1.ORDERS",
+      "row_count": 1500000
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "P_PARTKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "P_PARTKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 200000,
+            "histogram": [],
+            "max_value": 200000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "P_NAME",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "P_NAME",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 199997,
+            "histogram": [],
+            "max_value": "yellow white seashell lavender black",
+            "min_value": "almond antique blue royal burnished",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "P_MFGR",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "P_MFGR",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 5,
+            "histogram": [],
+            "max_value": "Manufacturer#5",
+            "min_value": "Manufacturer#1",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "P_BRAND",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "P_BRAND",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 25,
+            "histogram": [],
+            "max_value": "Brand#55",
+            "min_value": "Brand#11",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "P_TYPE",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "P_TYPE",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 150,
+            "histogram": [],
+            "max_value": "STANDARD POLISHED TIN",
+            "min_value": "ECONOMY ANODIZED BRASS",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "P_SIZE",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "P_SIZE",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 50,
+            "histogram": [],
+            "max_value": 50,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "P_CONTAINER",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "P_CONTAINER",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 40,
+            "histogram": [],
+            "max_value": "WRAP PKG",
+            "min_value": "JUMBO BAG",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "P_RETAILPRICE",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "P_RETAILPRICE",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 20899,
+            "histogram": [],
+            "max_value": 2098.99,
+            "min_value": 901.0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "P_COMMENT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "P_COMMENT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 131753,
+            "histogram": [],
+            "max_value": "zzle. quickly si",
+            "min_value": " Tire",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": "Part data as defined by TPC-H",
+      "name": "TPCH_SF1.PART",
+      "row_count": 200000
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "PS_PARTKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "PS_PARTKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 200000,
+            "histogram": [],
+            "max_value": 200000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "PS_SUPPKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "PS_SUPPKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 10000,
+            "histogram": [],
+            "max_value": 10000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "PS_AVAILQTY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "PS_AVAILQTY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 9999,
+            "histogram": [],
+            "max_value": 9999,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "PS_SUPPLYCOST",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "PS_SUPPLYCOST",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 99865,
+            "histogram": [],
+            "max_value": 1000.0,
+            "min_value": 1.0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "PS_COMMENT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "PS_COMMENT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 799124,
+            "histogram": [],
+            "max_value": "zzle. unusual decoys detect slyly blithely express frays. furiously ironic packages about the bold accounts are close requests. slowly silent reque",
+            "min_value": " Tiresias according to the quiet courts sleep against the ironic, final requests. carefully unusual requests affix fluffily quickly ironic packages. regular ",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": "Partsupp data as defined by TPC-H",
+      "name": "TPCH_SF1.PARTSUPP",
+      "row_count": 800000
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "R_REGIONKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "R_REGIONKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 5,
+            "histogram": [],
+            "max_value": 4,
+            "min_value": 0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "R_NAME",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "R_NAME",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 5,
+            "histogram": [],
+            "max_value": "MIDDLE EAST",
+            "min_value": "AFRICA",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "R_COMMENT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "R_COMMENT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 5,
+            "histogram": [],
+            "max_value": "uickly special accounts cajole carefully blithely close requests. carefully final asymptotes haggle furiousl",
+            "min_value": "ges. thinly even pinto beans ca",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": "Region data as defined by TPC-H",
+      "name": "TPCH_SF1.REGION",
+      "row_count": 5
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "S_SUPPKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "S_SUPPKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 10000,
+            "histogram": [],
+            "max_value": 10000,
+            "min_value": 1,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "S_NAME",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "S_NAME",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 10000,
+            "histogram": [],
+            "max_value": "Supplier#000010000",
+            "min_value": "Supplier#000000001",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "S_ADDRESS",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "S_ADDRESS",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 10000,
+            "histogram": [],
+            "max_value": "zzfDhdtZcvmVzA8rNFU,Yctj1zBN",
+            "min_value": "  9aW1wwnBJJPnCx,nox0MA48Y0zpI1IeVfYZ",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "S_NATIONKEY",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "S_NATIONKEY",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 25,
+            "histogram": [],
+            "max_value": 24,
+            "min_value": 0,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "S_PHONE",
+            "nullable": false
+          },
+          "harmonized_type": "text",
+          "name": "S_PHONE",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 10000,
+            "histogram": [],
+            "max_value": "34-998-900-4911",
+            "min_value": "10-102-116-6785",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "NUMBER",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "S_ACCTBAL",
+            "nullable": false
+          },
+          "harmonized_type": "number",
+          "name": "S_ACCTBAL",
+          "physical_type": "NUMBER",
+          "stats": {
+            "distinct_count": 9955,
+            "histogram": [],
+            "max_value": 9999.72,
+            "min_value": -998.22,
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "S_COMMENT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "S_COMMENT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 10000,
+            "histogram": [],
+            "max_value": "zzle furiously. bold accounts haggle furiously ironic excuses. fur",
+            "min_value": " about the blithely express foxes. bli",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": "Supplier data as defined by TPC-H",
+      "name": "TPCH_SF1.SUPPLIER",
+      "row_count": 10000
+    }
+  ]
+}

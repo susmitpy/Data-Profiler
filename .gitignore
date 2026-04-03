@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables
+.env
+
+# Secrets
+cred_store.json
+
+# Docs
+requirement_context/
+
+# AI Agent
+.agents/
+
+# Artifacts
+artifacts/
+
+# Checkpoint
+.profiler.checkpoint.json
+
+# Data
+data/
+
+# Logs
+logs/
+
+# Database files
+*.duckdb
+*.sqlite

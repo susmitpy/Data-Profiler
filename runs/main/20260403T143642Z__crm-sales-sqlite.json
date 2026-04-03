@@ -1,0 +1,498 @@
+{
+  "duration_ms": 41,
+  "errors": [],
+  "finished_at": "2026-04-03T14:40:07.147478Z",
+  "metadata": {
+    "concurrency": 1,
+    "distinct_count_mode": "exact",
+    "exclude_table": [],
+    "include_table": [],
+    "row_count_mode": "exact",
+    "sampling_limit": 0,
+    "seed": 1337,
+    "sqlite_tuned_reads": false,
+    "stats_depth": "basic"
+  },
+  "run_id": "20260403T143642Z",
+  "source_name": "CRM Sales Sqlite",
+  "source_path": "/Users/susmit/data_profiler/data/crm_sales.sqlite",
+  "source_type": "sqlite",
+  "started_at": "2026-04-03T14:40:07.106200Z",
+  "summary": {
+    "columns_profiled": 21,
+    "errors_count": 0,
+    "tables_discovered": 4,
+    "tables_profiled": 4
+  },
+  "tables": [
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "ACCOUNT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "ACCOUNT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 85,
+            "histogram": [],
+            "max_value": "dambase",
+            "min_value": "Acme Corporation",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "SECTOR",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "SECTOR",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 10,
+            "histogram": [],
+            "max_value": "telecommunications",
+            "min_value": "employment",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "YEAR_ESTABLISHED",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "YEAR_ESTABLISHED",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 35,
+            "histogram": [],
+            "max_value": "2017",
+            "min_value": "1979",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "REVENUE",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "REVENUE",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 85,
+            "histogram": [],
+            "max_value": "987.39",
+            "min_value": "1008.06",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "EMPLOYEES",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "EMPLOYEES",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 85,
+            "histogram": [],
+            "max_value": "978",
+            "min_value": "100",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "OFFICE_LOCATION",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "OFFICE_LOCATION",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 15,
+            "histogram": [],
+            "max_value": "United States",
+            "min_value": "Belgium",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "SUBSIDIARY_OF",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "SUBSIDIARY_OF",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 8,
+            "histogram": [],
+            "max_value": "Warephase",
+            "min_value": "",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "ACCOUNTS",
+      "row_count": 85
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "PRODUCT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "PRODUCT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 7,
+            "histogram": [],
+            "max_value": "MG Special",
+            "min_value": "GTK 500",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "SERIES",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "SERIES",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 3,
+            "histogram": [],
+            "max_value": "MG",
+            "min_value": "GTK",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "SALES_PRICE",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "SALES_PRICE",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 7,
+            "histogram": [],
+            "max_value": "550",
+            "min_value": "1096",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "PRODUCTS",
+      "row_count": 7
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "OPPORTUNITY_ID",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "OPPORTUNITY_ID",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 8800,
+            "histogram": [],
+            "max_value": "ZZY4516R",
+            "min_value": "0000I7AO",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "SALES_AGENT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "SALES_AGENT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 30,
+            "histogram": [],
+            "max_value": "Zane Levy",
+            "min_value": "Anna Snelling",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "PRODUCT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "PRODUCT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 7,
+            "histogram": [],
+            "max_value": "MG Special",
+            "min_value": "GTK 500",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "ACCOUNT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "ACCOUNT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 86,
+            "histogram": [],
+            "max_value": "dambase",
+            "min_value": "",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "DEAL_STAGE",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "DEAL_STAGE",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 4,
+            "histogram": [],
+            "max_value": "Won",
+            "min_value": "Engaging",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "ENGAGE_DATE",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "ENGAGE_DATE",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 422,
+            "histogram": [],
+            "max_value": "2017-12-27",
+            "min_value": "",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "CLOSE_DATE",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "CLOSE_DATE",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 307,
+            "histogram": [],
+            "max_value": "2017-12-31",
+            "min_value": "",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "CLOSE_VALUE",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "CLOSE_VALUE",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 2052,
+            "histogram": [],
+            "max_value": "999.0",
+            "min_value": "",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "SALES_PIPELINE",
+      "row_count": 8800
+    },
+    {
+      "columns": [
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "SALES_AGENT",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "SALES_AGENT",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 35,
+            "histogram": [],
+            "max_value": "Zane Levy",
+            "min_value": "Anna Snelling",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "MANAGER",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "MANAGER",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 6,
+            "histogram": [],
+            "max_value": "Summer Sewald",
+            "min_value": "Cara Losch",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        },
+        {
+          "column_schema": {
+            "comment": null,
+            "declared_type": "TEXT",
+            "default_value": null,
+            "is_primary_key": false,
+            "name": "REGIONAL_OFFICE",
+            "nullable": true
+          },
+          "harmonized_type": "text",
+          "name": "REGIONAL_OFFICE",
+          "physical_type": "TEXT",
+          "stats": {
+            "distinct_count": 3,
+            "histogram": [],
+            "max_value": "West",
+            "min_value": "Central",
+            "null_count": 0,
+            "numeric_descriptive": null
+          }
+        }
+      ],
+      "comment": null,
+      "name": "SALES_TEAMS",
+      "row_count": 35
+    }
+  ]
+}
