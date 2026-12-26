@@ -12,7 +12,7 @@ import duckdb
 from src.benchmarking import compute_throughput
 from src.config import RuntimeConfig, StatsDepth
 from src.models.data_source import DataSource
-from src.persistence import persist_run_summary, persist_source_artifacts
+from src.persistence import persist_run_summary
 from src.profiler import profile_sources
 
 
@@ -125,7 +125,6 @@ def _run_profile_for_scenario(
     )
     wall_clock_ms = int((perf_counter() - started) * 1000)
 
-    persist_source_artifacts(str(artifacts_dir), source_artifacts)
     persist_run_summary(str(artifacts_dir), run_summary)
 
     source_metrics = []

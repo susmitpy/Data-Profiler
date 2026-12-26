@@ -3,12 +3,16 @@ from pathlib import Path
 
 from pydantic import BaseModel, Field
 
+from src.persistence import write_json_atomic
+
 
 class CheckpointState(BaseModel):
     run_id: str
     schema_version: int = 1
     completed_tables: dict[str, set[str]] = Field(default_factory=dict)
     completed_sources: set[str] = Field(default_factory=set)
+    # None in checkpoints written before settings were recorded.
+    profiling_settings: dict[str, str | int] | None = None
 
 
 class CheckpointStore:
@@ -36,10 +40,7 @@ class CheckpointStore:
             key: sorted(list(values)) for key, values in state.completed_tables.items()
         }
         payload["completed_sources"] = sorted(list(state.completed_sources))
-        self._path.parent.mkdir(parents=True, exist_ok=True)
-        self._path.write_text(
-            json.dumps(payload, indent=2, sort_keys=True), encoding="utf-8"
-        )
+        write_json_atomic(self._path, payload)
 
     def mark_table_completed(
         self, state: CheckpointState, source_key: str, table_name: str

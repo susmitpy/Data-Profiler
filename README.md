@@ -94,7 +94,7 @@ During execution, runtime stdout/stderr is also written to:
 - `--stats-depth <basic|extended>`: parse both values; Phase 1 implements `basic`
 - `--seed <int>`: deterministic seed metadata for sampled mode
 - `--checkpoint-file <path>`: checkpoint location
-- `--resume`: resume from checkpoint when present
+- `--resume`: resume from checkpoint when present (see [Checkpoint and resume](#checkpoint-and-resume))
 - `--fail-fast`: abort on first source/table failure
 
 ### Precedence
@@ -176,6 +176,16 @@ Harmonized types use a shared taxonomy:
 - `unknown`
 
 Deterministic ordering is enforced by sorted table names and stable JSON key ordering.
+
+## Checkpoint and resume
+
+- Each finished table is written to `<output-dir>/chunks/<run_id>/<source hash>/<table hash>.json` before the checkpoint marks it complete, so results survive `--fail-fast` or a crash.
+- Each source artifact is written as soon as that source finishes. Its chunks are deleted once the artifact is written and the source is marked complete. Chunks of sources with failed tables are kept.
+- `--resume` continues the checkpoint's run: it keeps the original `run_id`, profiles only failed or unfinished tables, and replaces the partial artifact and summary with complete ones. Timings in them cover the latest session; `tables[].profiled_at` shows when each table was profiled.
+- Use the same `--output-dir` when resuming. A table whose chunk is missing or unreadable is profiled again, as is a completed source whose artifact is missing.
+- Current include/exclude filters apply to the merged output.
+- Resume fails if `sampling_limit`, `seed`, `stats_depth`, `distinct_count_mode` or `row_count_mode` changed, so one run never mixes settings.
+- Starting without `--resume` replaces the checkpoint. Leftover chunks of an abandoned run can be deleted by hand.
 
 ## Tests
 

@@ -75,7 +75,11 @@ Validation basis:
 - Continue-on-error behavior with optional fail-fast.
 - Structured source/table errors include engine context.
 - Checkpoint/resume implemented using engine-qualified identities (`<engine>:<source_name>`).
-- Checkpoint schema is strict `schema_version=2`.
+- A source is checkpointed as completed only when none of its tables failed; `--resume` retries failed tables and skips completed ones.
+- Checkpoint schema is strict `schema_version=1`; the optional `profiling_settings` field is absent in older checkpoints, which still load.
+- Finished tables are written to chunk files (`src/chunks.py`) before being checkpointed. Source artifacts are written per source inside `profile_sources`, then the source is marked complete, then its chunks are deleted.
+- Resume keeps the checkpoint's `run_id`, merges chunks into complete artifacts, and fails if the profiling settings changed.
+- Checkpoint, chunk and artifact writes are atomic (temp file, then replace).
 
 ### Persistence and artifacts
 - Deterministic JSON serialization with stable key ordering.
