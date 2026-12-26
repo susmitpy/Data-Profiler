@@ -7,7 +7,7 @@ from typing import TextIO
 
 from src.cli import build_effective_config, parse_cli_options
 from src.data_sources import load_data_sources
-from src.persistence import persist_run_summary, persist_source_artifacts
+from src.persistence import persist_run_summary
 from src.profiler import profile_sources
 
 logger = logging.getLogger(__name__)
@@ -69,7 +69,7 @@ def main():
                     "Verify --data-sources-file and --data-directory."
                 )
 
-            source_artifacts, run_summary = profile_sources(
+            _, run_summary = profile_sources(
                 sources=sources,
                 source_validation_errors=source_validation_errors,
                 config=config,
@@ -84,10 +84,9 @@ def main():
                 },
             )
 
-            persist_source_artifacts(config.output_dir, source_artifacts)
             summary_path = persist_run_summary(config.output_dir, run_summary)
 
-            print(f"Run id: {run_id}")
+            print(f"Run id: {run_summary.run_id}")
             print(f"Sources profiled: {run_summary.total_sources}")
             print(f"Tables profiled: {run_summary.total_tables_profiled}")
             print(f"Total errors: {run_summary.total_errors}")

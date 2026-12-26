@@ -71,6 +71,7 @@ class TableProfile(BaseModel):
     name: str
     comment: str | None = None
     row_count: int = Field(ge=0)
+    profiled_at: datetime | None = None
     columns: list[ColumnProfile] = Field(default_factory=list)
 
 

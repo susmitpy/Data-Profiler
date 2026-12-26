@@ -16,6 +16,7 @@ def _normalize(path):
         for table in payload["tables"]:
             for column in table.get("columns", []):
                 pass
+            assert table.pop("profiled_at")
     return payload
 
 
@@ -249,6 +250,7 @@ def test_mixed_engine_checkpoint_identity_includes_cloud_warehouses(tmp_path) ->
 
     checkpoint = tmp_path / "checkpoint.json"
     config = RuntimeConfig(
+        output_dir=str(tmp_path / "out"),
         checkpoint_file=str(checkpoint),
         resume=False,
         concurrency=1,

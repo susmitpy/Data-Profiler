@@ -23,6 +23,7 @@ requirement_context/
 
 # Artifacts
 artifacts/
+chunks/
 
 # Checkpoint
 .profiler.checkpoint.json
